@@ -7,4 +7,9 @@ const router = Router();
 router.use('/auth', authModule);
 router.use('/projects', projectsModule);
 
+
+router.get('/events', (req, res) => {
+  res.render('events', { title: 'Events', message: 'List of events coming soon!' });
+});
+
 export default router;
